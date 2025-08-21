@@ -10,14 +10,17 @@ public class VariablePractice extends OpMode {
         int teamNumber = 28026;
         double motorSpeed =0.75;
         boolean clawClosed = true;
+        String name = "Luna Techs";
+        int motorAngle = 90;
 
         telemetry. addData("team Number", teamNumber);
         telemetry. addData("motor speed", motorSpeed);
         telemetry. addData("claw closed", clawClosed);
-    }
+        telemetry. addData("Name", name);
+        telemetry. addData("motor angle", motorAngle);    }
 
     @Override
     public void loop() {
-        
+
     }
 }
